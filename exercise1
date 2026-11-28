@@ -1,0 +1,6 @@
+num1=int(input("Enter the first number: ")) #first number input
+num2=int(input("Enter the second number: ")) #second number input
+sum_result = num1 + num2    #sum result calculation
+print("The sum of", num1, "and", num2, "is", sum_result)
+product_result = num1 * num2 #product result calculation
+print("The product of", num1, "and", num2, "is", product_result)

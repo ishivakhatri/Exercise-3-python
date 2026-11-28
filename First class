@@ -1,0 +1,10 @@
+item1 = int(input("Enter item1: "))
+item2 = int(input("Enter item2: "))
+item3 = int(input("Enter item3: "))
+total = (
+    item1 * 2
+    + item2 * 3
+    + item3 * 4
+    )
+print("total  is", total)
+print("Monday", "Tuesday", "Wednesday")

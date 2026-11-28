@@ -1,0 +1,16 @@
+#ask the user to enter their first and last name
+full_name = input("Enter your first and last name: ")
+
+#find the position of the space
+space_position = full_name.find(" ")
+
+#extract the first name and last name using slicing
+first_name = full_name[:space_position]
+last_name = full_name[space_position + 1:]
+
+#capitalize the first letter of the first name and last name
+first_name = first_name.capitalize()
+last_name = last_name.capitalize()
+
+#print the Greetings
+print ("Hello,", first_name, last_name)
